@@ -1,0 +1,19 @@
+.button{
+    border: 0;
+    padding: 10px 20px;
+    border-radius: 20px;
+    margin: 20px ;
+    background-color: aquamarine;
+}
+
+.div-1{
+    background-color: lightcoral;
+    /* margin-bottom: 10px; */
+}
+.div-2{
+    background-color: lightblue;
+    /* margin-bottom: 10px; */
+}
+div{
+    margin-bottom: 20px ;
+}
